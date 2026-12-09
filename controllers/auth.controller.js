@@ -140,7 +140,7 @@ export const sendemail = async (req, res) => {
       } else {
         res.status(200).json({
           success: true,
-          message: "Enquiry sent to Inspiration Academy",
+          message: "Enquiry sent to Quality Lines",
         });
       }
     });
