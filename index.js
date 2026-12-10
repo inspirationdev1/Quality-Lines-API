@@ -36,8 +36,8 @@ const app = express();
 // const corsOptions = { exposedHeaders: "Authorization" };
 const corsOptions = {
   origin: [
-    "https://oracle-training-frontend.onrender.com",
-    "https://oracle.inspiration-academy.net",
+    "https://quality-lines-frontend.onrender.com",
+    "https://qualitylines.shop",
     "http://localhost:5173",
   ],
   credentials: true,
