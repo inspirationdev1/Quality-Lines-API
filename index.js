@@ -39,6 +39,7 @@ const corsOptions = {
     "https://quality-lines-frontend.onrender.com",
     "https://qualitylines.shop",
     "http://localhost:5173",
+    "https://www.qualitylines.shop",
   ],
   credentials: true,
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
